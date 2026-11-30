@@ -3,5 +3,20 @@ class Note:
         self.matricule = matricule
         self.valeur = valeur
 
+
+class GestionNotes:
+    def __init__(self):
+        self.notes = []
+
+    def ajouter(self, note):
+        self.notes.append(note)
+
     def afficher(self):
-        print(f"Matricule : {self.matricule}, Note : {self.valeur}")
+        for n in self.notes:
+            print(f"Matricule : {n.matricule}, Note : {n.valeur}")
+
+    def moyenne(self):
+        if len(self.notes) == 0:
+            return 0
+
+        return sum(n.valeur for n in self.notes) / len(self.notes)

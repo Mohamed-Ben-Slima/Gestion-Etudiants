@@ -1,0 +1,18 @@
+\# Gestion-Etudiants
+
+
+
+Application Python de gestion des étudiants et des notes.
+
+
+
+\## Fichiers
+
+\- main.py : fichier principal
+
+\- etudiant.py : gestion des étudiants
+
+\- note.py : gestion des notes
+
+
+

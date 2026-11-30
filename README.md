@@ -14,5 +14,9 @@ Application Python de gestion des étudiants et des notes.
 
 \- note.py : gestion des notes
 
+\## Installation
 
+
+
+Exécuter le fichier main.py pour lancer l'application.
 

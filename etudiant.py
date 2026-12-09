@@ -23,4 +23,5 @@ class GestionEtudiants:
 
     def afficher_tous(self):
         for e in self.etudiants:
-            e.afficher()
+            e.afficher()# modification en cours
+# autre modification

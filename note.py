@@ -3,6 +3,9 @@ class Note:
         self.matricule = matricule
         self.valeur = valeur
 
+    def afficher(self):
+        print(f"Matricule : {self.matricule}, Note : {self.valeur}")
+
 
 class GestionNotes:
     def __init__(self):
@@ -13,7 +16,7 @@ class GestionNotes:
 
     def afficher(self):
         for n in self.notes:
-            print(f"Matricule : {n.matricule}, Note : {n.valeur}")
+            n.afficher()
 
     def moyenne(self):
         if len(self.notes) == 0:

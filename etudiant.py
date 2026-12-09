@@ -5,7 +5,7 @@ class Etudiant:
         self.matricule = matricule
 
     def afficher(self):
-        print(f"{self.nom} {self.prenom} - {self.matricule}")
+        print(f"{self.nom} {self.prenom} - {self.matricule}")  # correction bug etudiant
 
 
 class GestionEtudiants:

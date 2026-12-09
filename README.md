@@ -20,3 +20,4 @@ Application Python de gestion des étudiants et des notes.
 
 Exécuter le fichier main.py pour lancer l'application.
 
+# Correctif urgent
